@@ -1,5 +1,3 @@
-// src/data/mockFarmlandPins.ts
-
 export type MockFarmlandPin = {
     CityCode: string;
     Latitude: number;
@@ -111,8 +109,8 @@ export type MockFarmlandPin = {
       JurisdictionAgricultureCommitteeName: "千代田区農業委員会"
     },
     {
-      CityCode: "131045",  // example: Tokyo-23-ward code
-      Latitude: 35.715,     // around Ueno, Tokyo
+      CityCode: "131045",
+      Latitude: 35.715,
       Longitude: 139.774,
       Address: "東京都台東区上野公園3-1",
       LandCategoryCode: "1",
@@ -147,8 +145,8 @@ export type MockFarmlandPin = {
       JurisdictionAgricultureCommitteeName: "台東区農業委員会"
     },
     {
-      CityCode: "131018",  // another ward
-      Latitude: 35.6586,   // around Shibuya
+      CityCode: "131018",
+      Latitude: 35.6586,
       Longitude: 139.7017,
       Address: "東京都渋谷区宇田川町21-1",
       LandCategoryCode: "2",
@@ -183,7 +181,7 @@ export type MockFarmlandPin = {
       JurisdictionAgricultureCommitteeName: "渋谷区農業委員会"
     },
     {
-      CityCode: "14100",   // example: Kanagawa Prefecture (Yokohama)
+      CityCode: "14100",
       Latitude: 35.4475,
       Longitude: 139.6423,
       Address: "神奈川県横浜市西区みなとみらい2-2-1",
@@ -219,7 +217,7 @@ export type MockFarmlandPin = {
       JurisdictionAgricultureCommitteeName: "横浜市農業委員会"
     },
     {
-      CityCode: "11201",   // Saitama Prefecture (example)
+      CityCode: "11201",
       Latitude: 35.8569,
       Longitude: 139.6489,
       Address: "埼玉県さいたま市大宮区桜木町1-7-5",

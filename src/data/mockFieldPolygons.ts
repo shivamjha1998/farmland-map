@@ -15,7 +15,7 @@ export type MockFieldPolygon = {
       ],
     },
     {
-      FieldId: "FIELD-002",  // for the Ueno pin
+      FieldId: "FIELD-002",
       coordinates: [
         { latitude: 35.7150,   longitude: 139.7740 },
         { latitude: 35.7153,   longitude: 139.7742 },
@@ -25,7 +25,7 @@ export type MockFieldPolygon = {
       ],
     },
     {
-      FieldId: "FIELD-003",  // for the Shibuya pin
+      FieldId: "FIELD-003",
       coordinates: [
         { latitude: 35.6586,   longitude: 139.7017 },
         { latitude: 35.6589,   longitude: 139.7019 },
@@ -35,7 +35,7 @@ export type MockFieldPolygon = {
       ],
     },
     {
-      FieldId: "FIELD-004",  // for Yokohama pin
+      FieldId: "FIELD-004",
       coordinates: [
         { latitude: 35.4475,   longitude: 139.6423 },
         { latitude: 35.4478,   longitude: 139.6426 },
@@ -45,7 +45,7 @@ export type MockFieldPolygon = {
       ],
     },
     {
-      FieldId: "FIELD-005",  // for Saitama pin
+      FieldId: "FIELD-005",
       coordinates: [
         { latitude: 35.8569,   longitude: 139.6489 },
         { latitude: 35.8572,   longitude: 139.6492 },

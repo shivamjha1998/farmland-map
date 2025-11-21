@@ -1,5 +1,3 @@
-// src/api/wagriFarmland.ts
-
 import { USE_MOCK, WAGRI_BASE_URL } from '../config/wagriConfig';
 import { MOCK_FARMLAND_PINS, MockFarmlandPin } from '../data/mockFarmlandPins';
 import { MOCK_FIELD_POLYGONS } from '../data/mockFieldPolygons';

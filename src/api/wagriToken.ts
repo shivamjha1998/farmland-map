@@ -7,7 +7,6 @@ let tokenExpiresAt = 0; // epoch seconds
 export async function getWagriToken(): Promise<string> {
   const now = Date.now() / 1000;
 
-  // reuse token if not about to expire (60s safety margin)
   if (cachedToken && now < tokenExpiresAt - 60) {
     return cachedToken;
   }

@@ -1,4 +1,3 @@
-// src/components/FarmlandMap.tsx
 import React, { useRef, useState } from 'react';
 import {
   ActivityIndicator,
@@ -148,8 +147,8 @@ const styles = StyleSheet.create({
     borderRadius: 8,
     alignItems: 'center',
     justifyContent: 'center',
-    elevation: 2, // for Android shadow
-    shadowColor: '#000', // iOS shadow
+    elevation: 2,
+    shadowColor: '#000',
     shadowOpacity: 0.3,
     shadowOffset: { width: 0, height: 2 },
     shadowRadius: 2,
